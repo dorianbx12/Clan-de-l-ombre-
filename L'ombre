@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clan de l’Ombre — Lore Officiel</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(circle at top, #111 0%, #000 60%);
+      color: #e0e0e0;
+      line-height: 1.7;
+    }
+    header {
+      padding: 80px 20px;
+      text-align: center;
+      background: linear-gradient(to bottom, #000, #050505);
+      border-bottom: 1px solid #222;
+    }
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 4px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #aaa;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    h2 {
+      font-size: 2rem;
+      border-left: 4px solid #555;
+      padding-left: 15px;
+      margin-bottom: 20px;
+    }
+    .divider {
+      height: 1px;
+      background: linear-gradient(to right, transparent, #333, transparent);
+      margin: 60px 0;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: #000;
+      color: #666;
+      font-size: 0.9rem;
+      border-top: 1px solid #222;
+    }
+    .quote {
+      font-style: italic;
+      color: #bbb;
+      border-left: 3px solid #444;
+      padding-left: 15px;
+      margin: 30px 0;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>CLAN DE L’OMBRE</h1>
+  <p>« Là où la lumière échoue, l’Ombre règne. »</p>
+</header><section>
+  <h2>Origine</h2>
+  <p>
+    Le Clan de l’Ombre est né lors de la Première Guerre de la Flamme. À une époque où le feu dominait tout,
+    un groupe de combattants refusa la tyrannie de la lumière aveuglante. Traqués, trahis et oubliés,
+    ils trouvèrent refuge dans l’obscurité.
+  </p>
+  <p>
+    Là, dans le silence, ils apprirent que la vraie puissance ne brûle pas : elle attend.
+  </p>
+</section><div class="divider"></div><section>
+  <h2>Philosophie</h2>
+  <p>
+    L’Ombre ne cherche pas la destruction aveugle. Elle observe, analyse et frappe quand le moment est parfait.
+    Contrairement à la Flamme, qui consume tout sans distinction, le Clan de l’Ombre agit avec précision.
+  </p>
+  <div class="quote">
+    « La Flamme crie sa force. L’Ombre la prouve. »
+  </div>
+</section><div class="divider"></div><section>
+  <h2>Structure du Clan</h2>
+  <ul>
+    <li><strong>Le Maître de l’Ombre</strong> — Chef suprême, détenteur du savoir interdit.</li>
+    <li><strong>Les Veilleurs</strong> — Stratèges et espions, ils voient avant les autres.</li>
+    <li><strong>Les Lames Noires</strong> — Exécutants, assassins et guerriers d’élite.</li>
+    <li><strong>Les Silencieux</strong> — Recrues en formation, encore sans nom.</li>
+  </ul>
+</section><div class="divider"></div><section>
+  <h2>Règles de l’Ombre</h2>
+  <ul>
+    <li>La loyauté avant la gloire.</li>
+    <li>Le silence avant la parole.</li>
+    <li>Aucune pitié pour les traîtres.</li>
+    <li>L’Ombre protège les siens.</li>
+  </ul>
+</section><div class="divider"></div><section>
+  <h2>La Guerre contre la Flamme</h2>
+  <p>
+    Le conflit entre l’Ombre et la Flamme est éternel. Là où la Flamme impose par la peur et le chaos,
+    l’Ombre répond par la stratégie et la patience.
+  </p>
+  <p>
+    Chaque victoire de la Flamme crée une nouvelle faiblesse. Et chaque faiblesse nourrit l’Ombre.
+  </p>
+</section><div class="divider"></div><section>
+  <h2>Rejoindre le Clan</h2>
+  <p>
+    Le Clan de l’Ombre ne recrute pas tout le monde. Seuls ceux capables de discipline, de réflexion
+    et de loyauté peuvent espérer porter la marque de l’Ombre.
+  </p>
+  <div class="quote">
+    « Entre dans l’Ombre volontairement… ou elle te prendra de force. »
+  </div>
+</section><footer>
+  <p>© Lore officiel — Clan de l’Ombre | RP</p>
+</footer></body>
+</html>
